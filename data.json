@@ -1,0 +1,5 @@
+{
+  "productionFloor": { "dell": 107, "monitors": 107, "mouses": 107, "keyboards": 107 },
+  "headsets": { "returned": 30, "functional": 19, "risk": 11, "stock": 12 },
+  "lastUpdated": "2026-02-13"
+}
